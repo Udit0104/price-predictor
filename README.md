@@ -92,4 +92,4 @@ This project uses a synthetically generated dataset for demonstration purposes. 
 
 ---
 
-*College AI Assignment Project*
+*College PDP Assignment Project*
